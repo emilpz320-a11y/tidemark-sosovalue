@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T01:24:24.168Z",
+  "generatedAt": "2026-11-29T07:25:35.382Z",
   "network": "testnet",
   "ticket": {
-    "id": "tm-b23762eb",
+    "id": "tm-4d94e546",
     "asset": "BTC",
     "side": "SELL",
     "symbol": "BTC-USD",
     "notional": 2000,
-    "limitPrice": 59129,
+    "limitPrice": 59519,
     "slippageBps": 0.1
   },
   "market": "perps",
@@ -21,17 +21,17 @@
   "status": "SIGNED_PREVIEW",
   "keyMode": "ephemeral key generated for this preview (not registered, never sent)",
   "order": {
-    "clOrdID": "tm-b23762eb",
+    "clOrdID": "tm-4d94e546",
     "modifier": 1,
     "side": 2,
     "type": 1,
     "timeInForce": 3,
-    "price": "59129",
-    "quantity": "0.03382",
+    "price": "59519",
+    "quantity": "0.03360",
     "reduceOnly": false,
     "positionSide": 1
   },
-  "orderNotional": 1999.74,
+  "orderNotional": 1999.84,
   "request": {
     "method": "POST",
     "url": "https://testnet-gw.sodex.dev/api/v1/perps/trade/orders",
@@ -40,13 +40,13 @@
       "symbolID": 1,
       "orders": [
         {
-          "clOrdID": "tm-b23762eb",
+          "clOrdID": "tm-4d94e546",
           "modifier": 1,
           "side": 2,
           "type": 1,
           "timeInForce": 3,
-          "price": "59129",
-          "quantity": "0.03382",
+          "price": "59519",
+          "quantity": "0.03360",
           "reduceOnly": false,
           "positionSide": 1
         }
@@ -55,18 +55,18 @@
     "headers": {
       "Content-Type": "application/json",
       "Accept": "application/json",
-      "X-API-Nonce": "1795915465012",
-      "X-API-Sign": "0x01577cd1d707a7f2…",
+      "X-API-Nonce": "1795937135716",
+      "X-API-Sign": "0x0106bd7bf1755ae1…",
       "X-API-Key": "preview-key"
     }
   },
-  "payloadHash": "0x1578f07e48fce2e91803ec81e2acf0cbec562a0ec29222016066fef07a967668",
+  "payloadHash": "0xa18dc499207c2f12599ba76226b42e1ed4d9b86cf1951c5989c7e51be309b880",
   "eip712Domain": {
     "name": "futures",
     "version": "1",
     "chainId": 138565,
     "verifyingContract": "0x0000000000000000000000000000000000000000"
   },
-  "signer": "0x4CEf442154680dc9c2382b2C9CCba39aF1d3e2a0",
+  "signer": "0x1532d86a7449Bf1D5eF2c32d59598bAd9350F4Ca",
   "signatureSelfCheck": true
 }
