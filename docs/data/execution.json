@@ -1,6 +1,67 @@
 {
-  "generatedAt": "2026-12-01T08:37:35.956Z",
+  "generatedAt": "2026-12-01T14:17:15.997Z",
   "network": "testnet",
-  "status": "NO_TICKET",
-  "note": "no AWAITING_CONFIRMATION ticket in this run"
+  "ticket": {
+    "id": "tm-ed0991a0",
+    "asset": "ssiDeFi",
+    "side": "BUY",
+    "symbol": "vDEFIssi_vUSDC",
+    "notional": 274.81,
+    "limitPrice": 0.4014,
+    "slippageBps": 3.8
+  },
+  "market": "spot",
+  "filters": {
+    "symbolID": 22,
+    "tickSize": "0.0001",
+    "stepSize": "0.01",
+    "minQuantity": "0.01",
+    "minNotional": "5"
+  },
+  "status": "SIGNED_PREVIEW",
+  "keyMode": "ephemeral key generated for this preview (not registered, never sent)",
+  "order": {
+    "symbolID": 22,
+    "clOrdID": "tm-ed0991a0",
+    "side": 1,
+    "type": 1,
+    "timeInForce": 3,
+    "price": "0.4014",
+    "quantity": "684.79"
+  },
+  "orderNotional": 274.87,
+  "request": {
+    "method": "POST",
+    "url": "https://testnet-gw.sodex.dev/api/v1/spot/trade/orders/batch",
+    "body": {
+      "accountID": 0,
+      "orders": [
+        {
+          "symbolID": 22,
+          "clOrdID": "tm-ed0991a0",
+          "side": 1,
+          "type": 1,
+          "timeInForce": 3,
+          "price": "0.4014",
+          "quantity": "684.79"
+        }
+      ]
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "X-API-Nonce": "1796134636276",
+      "X-API-Sign": "0x0166923f913a94f8…",
+      "X-API-Key": "preview-key"
+    }
+  },
+  "payloadHash": "0x460c18963cfb7d2ecbe691a9da58a5f49f2604ac1375bccfcc5499bbdad17366",
+  "eip712Domain": {
+    "name": "spot",
+    "version": "1",
+    "chainId": 138565,
+    "verifyingContract": "0x0000000000000000000000000000000000000000"
+  },
+  "signer": "0xD0f4D3b6C53A5d11d131182FAB2268A6B7c12970",
+  "signatureSelfCheck": true
 }
