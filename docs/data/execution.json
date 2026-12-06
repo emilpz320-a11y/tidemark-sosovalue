@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T13:11:31.551Z",
+  "generatedAt": "2026-12-06T19:03:54.759Z",
   "network": "testnet",
   "ticket": {
-    "id": "tm-1e96c864",
+    "id": "tm-243740dc",
     "asset": "SOL",
     "side": "BUY",
     "symbol": "SOL-USD",
     "notional": 212.5,
-    "limitPrice": 61.44,
+    "limitPrice": 61.76,
     "slippageBps": 0.8
   },
   "market": "perps",
@@ -21,17 +21,17 @@
   "status": "SIGNED_PREVIEW",
   "keyMode": "ephemeral key generated for this preview (not registered, never sent)",
   "order": {
-    "clOrdID": "tm-1e96c864",
+    "clOrdID": "tm-243740dc",
     "modifier": 1,
     "side": 1,
     "type": 1,
     "timeInForce": 3,
-    "price": "61.44",
-    "quantity": "3.458",
+    "price": "61.76",
+    "quantity": "3.440",
     "reduceOnly": false,
     "positionSide": 1
   },
-  "orderNotional": 212.46,
+  "orderNotional": 212.45,
   "request": {
     "method": "POST",
     "url": "https://testnet-gw.sodex.dev/api/v1/perps/trade/orders",
@@ -40,13 +40,13 @@
       "symbolID": 4,
       "orders": [
         {
-          "clOrdID": "tm-1e96c864",
+          "clOrdID": "tm-243740dc",
           "modifier": 1,
           "side": 1,
           "type": 1,
           "timeInForce": 3,
-          "price": "61.44",
-          "quantity": "3.458",
+          "price": "61.76",
+          "quantity": "3.440",
           "reduceOnly": false,
           "positionSide": 1
         }
@@ -55,18 +55,18 @@
     "headers": {
       "Content-Type": "application/json",
       "Accept": "application/json",
-      "X-API-Nonce": "1796562691858",
-      "X-API-Sign": "0x013918cd12a83854…",
+      "X-API-Nonce": "1796583835132",
+      "X-API-Sign": "0x0120c4d2d1c10c72…",
       "X-API-Key": "preview-key"
     }
   },
-  "payloadHash": "0x60c114b1946a129d701495b4deeb482defd7045e7c2a801d928b90ac73f892e0",
+  "payloadHash": "0xe110297debf4d187dc9a696ac34894acf0af3edc22aa89f4d9e441cf1d39b61f",
   "eip712Domain": {
     "name": "futures",
     "version": "1",
     "chainId": 138565,
     "verifyingContract": "0x0000000000000000000000000000000000000000"
   },
-  "signer": "0xe73ef67EdeE359fC89359F03FA819E2F5907F6c0",
+  "signer": "0x38037C934B7CA8Cca54d567200351fD520aCA503",
   "signatureSelfCheck": true
 }
