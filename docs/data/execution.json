@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T19:03:54.759Z",
+  "generatedAt": "2026-12-07T01:28:22.557Z",
   "network": "testnet",
   "ticket": {
-    "id": "tm-243740dc",
+    "id": "tm-e0cded22",
     "asset": "SOL",
     "side": "BUY",
     "symbol": "SOL-USD",
-    "notional": 212.5,
-    "limitPrice": 61.76,
+    "notional": 125,
+    "limitPrice": 60.52,
     "slippageBps": 0.8
   },
   "market": "perps",
@@ -21,17 +21,17 @@
   "status": "SIGNED_PREVIEW",
   "keyMode": "ephemeral key generated for this preview (not registered, never sent)",
   "order": {
-    "clOrdID": "tm-243740dc",
+    "clOrdID": "tm-e0cded22",
     "modifier": 1,
     "side": 1,
     "type": 1,
     "timeInForce": 3,
-    "price": "61.76",
-    "quantity": "3.440",
+    "price": "60.52",
+    "quantity": "2.065",
     "reduceOnly": false,
     "positionSide": 1
   },
-  "orderNotional": 212.45,
+  "orderNotional": 124.97,
   "request": {
     "method": "POST",
     "url": "https://testnet-gw.sodex.dev/api/v1/perps/trade/orders",
@@ -40,13 +40,13 @@
       "symbolID": 4,
       "orders": [
         {
-          "clOrdID": "tm-243740dc",
+          "clOrdID": "tm-e0cded22",
           "modifier": 1,
           "side": 1,
           "type": 1,
           "timeInForce": 3,
-          "price": "61.76",
-          "quantity": "3.440",
+          "price": "60.52",
+          "quantity": "2.065",
           "reduceOnly": false,
           "positionSide": 1
         }
@@ -55,18 +55,18 @@
     "headers": {
       "Content-Type": "application/json",
       "Accept": "application/json",
-      "X-API-Nonce": "1796583835132",
-      "X-API-Sign": "0x0120c4d2d1c10c72…",
+      "X-API-Nonce": "1796606902946",
+      "X-API-Sign": "0x01c8c21862b38703…",
       "X-API-Key": "preview-key"
     }
   },
-  "payloadHash": "0xe110297debf4d187dc9a696ac34894acf0af3edc22aa89f4d9e441cf1d39b61f",
+  "payloadHash": "0xffa45c65fbd8a6ce172dee125a88017b01872ab2e55e436f20b1305c1cf92860",
   "eip712Domain": {
     "name": "futures",
     "version": "1",
     "chainId": 138565,
     "verifyingContract": "0x0000000000000000000000000000000000000000"
   },
-  "signer": "0x38037C934B7CA8Cca54d567200351fD520aCA503",
+  "signer": "0xCCC94C050e488A444aD346C06Ee6f638252896c2",
   "signatureSelfCheck": true
 }
