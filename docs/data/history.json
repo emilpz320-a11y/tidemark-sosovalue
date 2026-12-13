@@ -9112,6 +9112,105 @@
           "stop": 46419.8447
         }
       ]
+    },
+    {
+      "at": "2026-12-13T08:10:25.932Z",
+      "regime": "RISK-ON",
+      "macroRisk": 0,
+      "signals": [
+        {
+          "id": "BTC",
+          "score": 0.389,
+          "confidence": 0.62,
+          "stance": "BUY",
+          "price": 48604.96
+        },
+        {
+          "id": "ETH",
+          "score": 0.21,
+          "confidence": 0.24,
+          "stance": "BUY",
+          "price": 1493.41
+        },
+        {
+          "id": "SOL",
+          "score": -0.225,
+          "confidence": 0.25,
+          "stance": "SELL",
+          "price": 58.3
+        },
+        {
+          "id": "ssiMAG7",
+          "score": -0.274,
+          "confidence": 0.23,
+          "stance": "SELL",
+          "price": 8.748778132644
+        },
+        {
+          "id": "ssiDeFi",
+          "score": 0.042,
+          "confidence": 0.06,
+          "stance": "HOLD",
+          "price": 5.532993626818
+        },
+        {
+          "id": "ssiMeme",
+          "score": -0.049,
+          "confidence": 0.04,
+          "stance": "HOLD",
+          "price": 4.418043704308
+        },
+        {
+          "id": "ssiAI",
+          "score": -0.091,
+          "confidence": 0.1,
+          "stance": "HOLD",
+          "price": 3.156908186673
+        },
+        {
+          "id": "ssiLayer1",
+          "score": -0.227,
+          "confidence": 0.22,
+          "stance": "SELL",
+          "price": 6.512083141599
+        },
+        {
+          "id": "ssiRWA",
+          "score": -0.413,
+          "confidence": 0.56,
+          "stance": "SELL",
+          "price": 3.0624634578
+        }
+      ],
+      "tickets": [
+        {
+          "id": "tm-e3a8526b",
+          "asset": "BTC",
+          "symbol": "BTC-USD",
+          "side": "BUY",
+          "notional": 1481.48,
+          "entry": 48558,
+          "stop": 46523.419799999996
+        },
+        {
+          "id": "tm-ca15ce3e",
+          "asset": "SOL",
+          "symbol": "SOL-USD",
+          "side": "SELL",
+          "notional": 519.21,
+          "entry": 58.23,
+          "stop": 61.036685999999996
+        },
+        {
+          "id": "tm-af9fcd87",
+          "asset": "ETH",
+          "symbol": "ETH-USD",
+          "side": "BUY",
+          "notional": 521.17,
+          "entry": 1492.1,
+          "stop": 1423.3141899999998
+        }
+      ]
     }
   ]
 }
