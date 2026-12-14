@@ -1,6 +1,72 @@
 {
-  "generatedAt": "2026-12-14T14:02:48.323Z",
+  "generatedAt": "2026-12-14T19:36:20.532Z",
   "network": "testnet",
-  "status": "NO_TICKET",
-  "note": "no AWAITING_CONFIRMATION ticket in this run"
+  "ticket": {
+    "id": "tm-877e09da",
+    "asset": "SOL",
+    "side": "SELL",
+    "symbol": "SOL-USD",
+    "notional": 1621.62,
+    "limitPrice": 56.97,
+    "slippageBps": 0.9
+  },
+  "market": "perps",
+  "filters": {
+    "symbolID": 4,
+    "tickSize": "0.01",
+    "stepSize": "0.001",
+    "minQuantity": "0.001",
+    "minNotional": "10"
+  },
+  "status": "SIGNED_PREVIEW",
+  "keyMode": "ephemeral key generated for this preview (not registered, never sent)",
+  "order": {
+    "clOrdID": "tm-877e09da",
+    "modifier": 1,
+    "side": 2,
+    "type": 1,
+    "timeInForce": 3,
+    "price": "56.97",
+    "quantity": "28.464",
+    "reduceOnly": false,
+    "positionSide": 1
+  },
+  "orderNotional": 1621.59,
+  "request": {
+    "method": "POST",
+    "url": "https://testnet-gw.sodex.dev/api/v1/perps/trade/orders",
+    "body": {
+      "accountID": 0,
+      "symbolID": 4,
+      "orders": [
+        {
+          "clOrdID": "tm-877e09da",
+          "modifier": 1,
+          "side": 2,
+          "type": 1,
+          "timeInForce": 3,
+          "price": "56.97",
+          "quantity": "28.464",
+          "reduceOnly": false,
+          "positionSide": 1
+        }
+      ]
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "X-API-Nonce": "1797276980952",
+      "X-API-Sign": "0x01673b6f4a763055…",
+      "X-API-Key": "preview-key"
+    }
+  },
+  "payloadHash": "0x5c7701c3123752c82a44234425c728361b80211a99e0283e9a04c77b2e3ad0b1",
+  "eip712Domain": {
+    "name": "futures",
+    "version": "1",
+    "chainId": 138565,
+    "verifyingContract": "0x0000000000000000000000000000000000000000"
+  },
+  "signer": "0x03C16c1fdB05776b9F5A713A5a3a13ac35E0a317",
+  "signatureSelfCheck": true
 }
