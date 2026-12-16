@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T08:33:20.287Z",
+  "generatedAt": "2026-12-16T21:03:12.675Z",
   "network": "testnet",
   "ticket": {
-    "id": "tm-80c0129a",
+    "id": "tm-83ded48f",
     "asset": "SOL",
-    "side": "BUY",
+    "side": "SELL",
     "symbol": "SOL-USD",
-    "notional": 649.47,
-    "limitPrice": 55.77,
+    "notional": 675.53,
+    "limitPrice": 53.95,
     "slippageBps": 0.9
   },
   "market": "perps",
@@ -21,17 +21,17 @@
   "status": "SIGNED_PREVIEW",
   "keyMode": "ephemeral key generated for this preview (not registered, never sent)",
   "order": {
-    "clOrdID": "tm-80c0129a",
+    "clOrdID": "tm-83ded48f",
     "modifier": 1,
-    "side": 1,
+    "side": 2,
     "type": 1,
     "timeInForce": 3,
-    "price": "55.77",
-    "quantity": "11.645",
+    "price": "53.95",
+    "quantity": "12.521",
     "reduceOnly": false,
     "positionSide": 1
   },
-  "orderNotional": 649.44,
+  "orderNotional": 675.51,
   "request": {
     "method": "POST",
     "url": "https://testnet-gw.sodex.dev/api/v1/perps/trade/orders",
@@ -40,13 +40,13 @@
       "symbolID": 4,
       "orders": [
         {
-          "clOrdID": "tm-80c0129a",
+          "clOrdID": "tm-83ded48f",
           "modifier": 1,
-          "side": 1,
+          "side": 2,
           "type": 1,
           "timeInForce": 3,
-          "price": "55.77",
-          "quantity": "11.645",
+          "price": "53.95",
+          "quantity": "12.521",
           "reduceOnly": false,
           "positionSide": 1
         }
@@ -55,18 +55,18 @@
     "headers": {
       "Content-Type": "application/json",
       "Accept": "application/json",
-      "X-API-Nonce": "1797410000688",
-      "X-API-Sign": "0x011af3dd2f586392…",
+      "X-API-Nonce": "1797454993009",
+      "X-API-Sign": "0x016cd2712cff41fd…",
       "X-API-Key": "preview-key"
     }
   },
-  "payloadHash": "0x184436392f49b6f9e52b06dd0565eaf01eec728c39952a1af6ecb352d8c515bb",
+  "payloadHash": "0x1f8bf9570edec1e6f86cd508ed8914c5b4bbc745e86720da69261221911130d2",
   "eip712Domain": {
     "name": "futures",
     "version": "1",
     "chainId": 138565,
     "verifyingContract": "0x0000000000000000000000000000000000000000"
   },
-  "signer": "0x5B924b470094dF46fC0aEA76c6ab055A1497D173",
+  "signer": "0x07506642f6071077d3e9D20661B20B17c92D3cB9",
   "signatureSelfCheck": true
 }
