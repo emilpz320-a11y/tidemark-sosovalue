@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T05:21:04.700Z",
+  "generatedAt": "2026-12-18T12:43:39.818Z",
   "network": "testnet",
   "ticket": {
-    "id": "tm-de7fe79c",
+    "id": "tm-b7939f66",
     "asset": "BTC",
     "side": "SELL",
     "symbol": "BTC-USD",
-    "notional": 705.39,
-    "limitPrice": 44563,
+    "notional": 765.24,
+    "limitPrice": 44473,
     "slippageBps": 0.1
   },
   "market": "perps",
@@ -21,17 +21,17 @@
   "status": "SIGNED_PREVIEW",
   "keyMode": "ephemeral key generated for this preview (not registered, never sent)",
   "order": {
-    "clOrdID": "tm-de7fe79c",
+    "clOrdID": "tm-b7939f66",
     "modifier": 1,
     "side": 2,
     "type": 1,
     "timeInForce": 3,
-    "price": "44563",
-    "quantity": "0.01582",
+    "price": "44473",
+    "quantity": "0.01720",
     "reduceOnly": false,
     "positionSide": 1
   },
-  "orderNotional": 704.99,
+  "orderNotional": 764.94,
   "request": {
     "method": "POST",
     "url": "https://testnet-gw.sodex.dev/api/v1/perps/trade/orders",
@@ -40,13 +40,13 @@
       "symbolID": 1,
       "orders": [
         {
-          "clOrdID": "tm-de7fe79c",
+          "clOrdID": "tm-b7939f66",
           "modifier": 1,
           "side": 2,
           "type": 1,
           "timeInForce": 3,
-          "price": "44563",
-          "quantity": "0.01582",
+          "price": "44473",
+          "quantity": "0.01720",
           "reduceOnly": false,
           "positionSide": 1
         }
@@ -55,18 +55,18 @@
     "headers": {
       "Content-Type": "application/json",
       "Accept": "application/json",
-      "X-API-Nonce": "1797571265086",
-      "X-API-Sign": "0x010d79a8dd703913…",
+      "X-API-Nonce": "1797597820217",
+      "X-API-Sign": "0x01d8e730e08f57e3…",
       "X-API-Key": "preview-key"
     }
   },
-  "payloadHash": "0x72242e0f687d833f722af193148c30ea16410314294bda8aee4f78fea2e23cd8",
+  "payloadHash": "0x915603bd9a0c287207bf2c26eeb843c116bb8b0d96537830f16cd9f66f958faf",
   "eip712Domain": {
     "name": "futures",
     "version": "1",
     "chainId": 138565,
     "verifyingContract": "0x0000000000000000000000000000000000000000"
   },
-  "signer": "0x45361fC2D762eb413dCFbDC67EaF721B95A99B66",
+  "signer": "0x54f82401833d43a4E1c89BFfa87D06256aE847c2",
   "signatureSelfCheck": true
 }
