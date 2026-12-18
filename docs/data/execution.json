@@ -1,72 +1,67 @@
 {
-  "generatedAt": "2026-12-18T12:43:39.818Z",
+  "generatedAt": "2026-12-18T21:58:46.459Z",
   "network": "testnet",
   "ticket": {
-    "id": "tm-b7939f66",
-    "asset": "BTC",
-    "side": "SELL",
-    "symbol": "BTC-USD",
-    "notional": 765.24,
-    "limitPrice": 44473,
-    "slippageBps": 0.1
+    "id": "tm-54cc873b",
+    "asset": "ssiDeFi",
+    "side": "BUY",
+    "symbol": "vDEFIssi_vUSDC",
+    "notional": 707.61,
+    "limitPrice": 0.3679,
+    "slippageBps": 9.7
   },
-  "market": "perps",
+  "market": "spot",
   "filters": {
-    "symbolID": 1,
-    "tickSize": "1",
-    "stepSize": "0.00001",
-    "minQuantity": "0.00001",
-    "minNotional": "10"
+    "symbolID": 22,
+    "tickSize": "0.0001",
+    "stepSize": "0.01",
+    "minQuantity": "0.01",
+    "minNotional": "5"
   },
   "status": "SIGNED_PREVIEW",
   "keyMode": "ephemeral key generated for this preview (not registered, never sent)",
   "order": {
-    "clOrdID": "tm-b7939f66",
-    "modifier": 1,
-    "side": 2,
+    "symbolID": 22,
+    "clOrdID": "tm-54cc873b",
+    "side": 1,
     "type": 1,
     "timeInForce": 3,
-    "price": "44473",
-    "quantity": "0.01720",
-    "reduceOnly": false,
-    "positionSide": 1
+    "price": "0.3679",
+    "quantity": "1924.90"
   },
-  "orderNotional": 764.94,
+  "orderNotional": 708.17,
   "request": {
     "method": "POST",
-    "url": "https://testnet-gw.sodex.dev/api/v1/perps/trade/orders",
+    "url": "https://testnet-gw.sodex.dev/api/v1/spot/trade/orders/batch",
     "body": {
       "accountID": 0,
-      "symbolID": 1,
       "orders": [
         {
-          "clOrdID": "tm-b7939f66",
-          "modifier": 1,
-          "side": 2,
+          "symbolID": 22,
+          "clOrdID": "tm-54cc873b",
+          "side": 1,
           "type": 1,
           "timeInForce": 3,
-          "price": "44473",
-          "quantity": "0.01720",
-          "reduceOnly": false,
-          "positionSide": 1
+          "price": "0.3679",
+          "quantity": "1924.90"
         }
       ]
     },
     "headers": {
       "Content-Type": "application/json",
       "Accept": "application/json",
-      "X-API-Nonce": "1797597820217",
-      "X-API-Sign": "0x01d8e730e08f57e3…",
+      "X-API-Nonce": "1797631126761",
+      "X-API-Sign": "0x017d6dd71207a6f6…",
       "X-API-Key": "preview-key"
     }
   },
-  "payloadHash": "0x915603bd9a0c287207bf2c26eeb843c116bb8b0d96537830f16cd9f66f958faf",
+  "payloadHash": "0x87556aa37cab1a930ec8b24863c7554fc321c192b91b632f5304be4876b4b2ba",
   "eip712Domain": {
-    "name": "futures",
+    "name": "spot",
     "version": "1",
     "chainId": 138565,
     "verifyingContract": "0x0000000000000000000000000000000000000000"
   },
-  "signer": "0x54f82401833d43a4E1c89BFfa87D06256aE847c2",
+  "signer": "0x91571d0C379397CB7a81476C11420b49c08C54fa",
   "signatureSelfCheck": true
 }
