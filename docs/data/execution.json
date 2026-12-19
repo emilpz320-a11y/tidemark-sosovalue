@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T21:58:46.459Z",
+  "generatedAt": "2026-12-19T05:10:35.699Z",
   "network": "testnet",
   "ticket": {
-    "id": "tm-54cc873b",
+    "id": "tm-9f11eaae",
     "asset": "ssiDeFi",
     "side": "BUY",
     "symbol": "vDEFIssi_vUSDC",
-    "notional": 707.61,
-    "limitPrice": 0.3679,
-    "slippageBps": 9.7
+    "notional": 574.14,
+    "limitPrice": 0.3701,
+    "slippageBps": 6.5
   },
   "market": "spot",
   "filters": {
@@ -22,14 +22,14 @@
   "keyMode": "ephemeral key generated for this preview (not registered, never sent)",
   "order": {
     "symbolID": 22,
-    "clOrdID": "tm-54cc873b",
+    "clOrdID": "tm-9f11eaae",
     "side": 1,
     "type": 1,
     "timeInForce": 3,
-    "price": "0.3679",
-    "quantity": "1924.90"
+    "price": "0.3701",
+    "quantity": "1552.19"
   },
-  "orderNotional": 708.17,
+  "orderNotional": 574.47,
   "request": {
     "method": "POST",
     "url": "https://testnet-gw.sodex.dev/api/v1/spot/trade/orders/batch",
@@ -38,30 +38,30 @@
       "orders": [
         {
           "symbolID": 22,
-          "clOrdID": "tm-54cc873b",
+          "clOrdID": "tm-9f11eaae",
           "side": 1,
           "type": 1,
           "timeInForce": 3,
-          "price": "0.3679",
-          "quantity": "1924.90"
+          "price": "0.3701",
+          "quantity": "1552.19"
         }
       ]
     },
     "headers": {
       "Content-Type": "application/json",
       "Accept": "application/json",
-      "X-API-Nonce": "1797631126761",
-      "X-API-Sign": "0x017d6dd71207a6f6…",
+      "X-API-Nonce": "1797657036020",
+      "X-API-Sign": "0x013b104925ac81e8…",
       "X-API-Key": "preview-key"
     }
   },
-  "payloadHash": "0x87556aa37cab1a930ec8b24863c7554fc321c192b91b632f5304be4876b4b2ba",
+  "payloadHash": "0x9e09e080c16a02071074521ad6b2cab3986fc583ab8287171ce371b89fd0c927",
   "eip712Domain": {
     "name": "spot",
     "version": "1",
     "chainId": 138565,
     "verifyingContract": "0x0000000000000000000000000000000000000000"
   },
-  "signer": "0x91571d0C379397CB7a81476C11420b49c08C54fa",
+  "signer": "0xBd498B00554B0563e269d9701055Bd19478C7A0B",
   "signatureSelfCheck": true
 }
