@@ -1,17 +1,17 @@
 {
   "project": "Tidemark",
   "version": 1,
-  "generatedAt": "2026-12-20T17:21:24.616Z",
+  "generatedAt": "2026-12-20T21:35:56.437Z",
   "sources": {
     "sosovalueCalls": 21,
     "sodex": "mainnet public order books (read-only)"
   },
   "regime": {
-    "score": -0.601,
+    "score": -0.681,
     "available": true,
     "label": "RISK-OFF",
-    "marketCapChange24h": -0.0050222957,
-    "note": "RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
+    "marketCapChange24h": -0.008606023499999999,
+    "note": "RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
   },
   "macro": {
     "risk": 0.75,
@@ -19,17 +19,17 @@
       {
         "date": "2026-12-22",
         "event": "Core PCE Price Index (YoY)",
-        "hours": 44
+        "hours": 40
       },
       {
         "date": "2026-12-22",
         "event": "Core PCE Price Index (MoM)",
-        "hours": 44
+        "hours": 40
       },
       {
         "date": "2026-12-22",
         "event": "GDP (QoQ)",
-        "hours": 44
+        "hours": 40
       }
     ],
     "nextMeeting": {
@@ -43,9 +43,9 @@
   "brief": {
     "headline": "SELL Bitcoin",
     "lines": [
-      "Regime: RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75.",
+      "Regime: RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75.",
       "Macro: 3 high-impact release(s) within 48h: Core PCE Price Index (YoY), Core PCE Price Index (MoM), GDP (QoQ); next FOMC 2027-01-27 (82.7% on 425-450 bps).",
-      "Top idea: SELL Bitcoin (confidence 0.46). 4 actionable signal(s) out of 9 assets.",
+      "Top idea: SELL Bitcoin (confidence 0.32). 3 actionable signal(s) out of 9 assets.",
       "1 ticket(s) priced against live SoDEX books and waiting for human confirmation.",
       "Watchlist only (no SoDEX market): SELL SSI RWA index."
     ]
@@ -73,50 +73,34 @@
           "note": "inflow streak of 1 day(s); 5-day net -$902.3M"
         },
         "momentum": {
-          "score": -0.049,
+          "score": -0.233,
           "available": true,
-          "change24h": -0.0048,
-          "rangePosition": 0.114,
+          "change24h": -0.012,
+          "rangePosition": -0.012,
           "dailyRangePct": 0.033,
-          "note": "-0.48% in 24h, trading in the middle third of its daily range"
+          "note": "-1.20% in 24h, trading in the middle third of its daily range"
         },
         "news": {
-          "score": -0.833,
-          "available": true,
-          "articles": 1,
-          "positive": 0,
-          "negative": 1,
-          "evidence": [
-            {
-              "title": "Crypto Market Capitalization Declines as U.S. Senate Confirms SEC and CFTC Commissioners",
-              "url": "https://sosovalue.com/research/2134687883811033088?from=888001",
-              "ageHours": 0.8,
-              "sentiment": -0.833
-            }
-          ],
-          "note": "1 articles: 0 positive, 1 negative (recency-weighted)"
+          "score": 0,
+          "available": false,
+          "note": "no recent news",
+          "evidence": []
         },
-        "price": 46759.25,
+        "price": 46662.05,
         "regime": {
-          "score": -0.601,
+          "score": -0.681,
           "available": true,
           "label": "RISK-OFF",
-          "marketCapChange24h": -0.0050222957,
-          "note": "RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
+          "marketCapChange24h": -0.008606023499999999,
+          "note": "RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
         }
       },
       "signal": {
-        "score": -0.46,
-        "confidence": 0.46,
+        "score": -0.421,
+        "confidence": 0.32,
         "stance": "SELL",
         "agreement": 1,
         "contributions": [
-          {
-            "factor": "news",
-            "weight": 0.25,
-            "score": -0.833,
-            "contribution": -0.208
-          },
           {
             "factor": "flow",
             "weight": 0.35,
@@ -124,34 +108,34 @@
             "contribution": -0.177
           },
           {
-            "factor": "regime",
-            "weight": 0.1,
-            "score": -0.601,
-            "contribution": -0.06
-          },
-          {
             "factor": "momentum",
             "weight": 0.3,
-            "score": -0.049,
-            "contribution": -0.015
+            "score": -0.233,
+            "contribution": -0.07
+          },
+          {
+            "factor": "regime",
+            "weight": 0.1,
+            "score": -0.681,
+            "contribution": -0.068
           }
         ]
       },
       "explain": {
-        "summary": "Lean short / reduce Bitcoin: composite -0.46, confidence 0.46.",
-        "why": "Drivers: news sentiment strongly negative (1 articles: 0 positive, 1 negative (recency-weighted)); ETF flows strongly negative (inflow streak of 1 day(s); 5-day net -$902.3M); market regime strongly negative (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75).",
+        "summary": "Lean short / reduce Bitcoin: composite -0.421, confidence 0.32.",
+        "why": "Drivers: ETF flows strongly negative (inflow streak of 1 day(s); 5-day net -$902.3M); price momentum negative (-1.20% in 24h, trading in the middle third of its daily range); market regime strongly negative (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75).",
         "risk": "All live factors agree; the main risk is a macro surprise."
       },
       "decision": {
         "id": "BTC",
         "action": "PROPOSE",
         "side": "SELL",
-        "notional": 580.81,
+        "notional": 404.04,
         "stopPct": 0.0495,
-        "maxLoss": 28.75,
+        "maxLoss": 20,
         "guards": []
       },
-      "ticket": "tm-6377b7cb"
+      "ticket": "tm-1fa4be7f"
     },
     {
       "id": "ETH",
@@ -175,55 +159,55 @@
           "note": "inflow streak of 2 day(s); 5-day net $47.8M"
         },
         "momentum": {
-          "score": -0.147,
+          "score": -0.15,
           "available": true,
-          "change24h": -0.0056,
-          "rangePosition": -0.092,
-          "dailyRangePct": 0.0451,
-          "note": "-0.56% in 24h, trading in the middle third of its daily range"
+          "change24h": -0.0073,
+          "rangePosition": -0.017,
+          "dailyRangePct": 0.045,
+          "note": "-0.73% in 24h, trading in the middle third of its daily range"
         },
         "news": {
-          "score": -0.562,
+          "score": -0.667,
           "available": true,
-          "articles": 3,
+          "articles": 1,
           "positive": 0,
-          "negative": 2,
+          "negative": 1,
           "evidence": [
             {
-              "title": "In the past 24 hours, the total contract liquidations across the network reached $279 million, mainly liquidating long positions.",
-              "url": "https://sosovalue.com/research/2134672747820871680?from=888001",
-              "ageHours": 1.9,
-              "sentiment": -0.875
-            },
-            {
-              "title": "Crypto Market Capitalization Declines as U.S. Senate Confirms SEC and CFTC Commissioners",
-              "url": "https://sosovalue.com/research/2134687883811033088?from=888001",
-              "ageHours": 0.8,
-              "sentiment": -0.833
+              "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+              "url": "https://sosovalue.com/research/2134759177569828864?from=888001",
+              "ageHours": 0.4,
+              "sentiment": -0.667
             }
           ],
-          "note": "3 articles: 0 positive, 2 negative (recency-weighted)"
+          "note": "1 articles: 0 positive, 1 negative (recency-weighted)"
         },
-        "price": 1546.81,
+        "price": 1549.4,
         "regime": {
-          "score": -0.601,
+          "score": -0.681,
           "available": true,
           "label": "RISK-OFF",
-          "marketCapChange24h": -0.0050222957,
-          "note": "RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
+          "marketCapChange24h": -0.008606023499999999,
+          "note": "RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
         }
       },
       "signal": {
-        "score": -0.178,
-        "confidence": 0.15,
+        "score": -0.213,
+        "confidence": 0.18,
         "stance": "HOLD",
         "agreement": 0.75,
         "contributions": [
           {
             "factor": "news",
             "weight": 0.25,
-            "score": -0.562,
-            "contribution": -0.14
+            "score": -0.667,
+            "contribution": -0.167
+          },
+          {
+            "factor": "regime",
+            "weight": 0.1,
+            "score": -0.681,
+            "contribution": -0.068
           },
           {
             "factor": "flow",
@@ -232,22 +216,16 @@
             "contribution": 0.067
           },
           {
-            "factor": "regime",
-            "weight": 0.1,
-            "score": -0.601,
-            "contribution": -0.06
-          },
-          {
             "factor": "momentum",
             "weight": 0.3,
-            "score": -0.147,
-            "contribution": -0.044
+            "score": -0.15,
+            "contribution": -0.045
           }
         ]
       },
       "explain": {
-        "summary": "Stay flat Ethereum: composite -0.178, confidence 0.15.",
-        "why": "Drivers: news sentiment strongly negative (3 articles: 0 positive, 2 negative (recency-weighted)); ETF flows supportive (inflow streak of 2 day(s); 5-day net $47.8M); market regime strongly negative (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75).",
+        "summary": "Stay flat Ethereum: composite -0.213, confidence 0.18.",
+        "why": "Drivers: news sentiment strongly negative (1 articles: 0 positive, 1 negative (recency-weighted)); market regime strongly negative (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75); ETF flows supportive (inflow streak of 2 day(s); 5-day net $47.8M).",
         "risk": "What would change the view: ETF flows is pointing the other way (inflow streak of 2 day(s); 5-day net $47.8M)."
       },
       "decision": {
@@ -280,12 +258,12 @@
           "note": "inflow streak of 0 day(s); 5-day net $460.3K"
         },
         "momentum": {
-          "score": 0.049,
+          "score": -0.104,
           "available": true,
-          "change24h": 0.0033,
-          "rangePosition": -0.041,
-          "dailyRangePct": 0.0447,
-          "note": "+0.33% in 24h, trading in the middle third of its daily range"
+          "change24h": -0.0032,
+          "rangePosition": -0.1,
+          "dailyRangePct": 0.0448,
+          "note": "-0.32% in 24h, trading in the middle third of its daily range"
         },
         "news": {
           "score": 0.5,
@@ -297,26 +275,26 @@
             {
               "title": "Solana core developers aim to achieve post-quantum asset security and consensus security by February 2027",
               "url": "https://sosovalue.com/research/2134685292032028672?from=888001",
-              "ageHours": 1,
+              "ageHours": 5.3,
               "sentiment": 0.5
             }
           ],
           "note": "1 articles: 1 positive, 0 negative (recency-weighted)"
         },
-        "price": 60.18,
+        "price": 60.1,
         "regime": {
-          "score": -0.601,
+          "score": -0.681,
           "available": true,
           "label": "RISK-OFF",
-          "marketCapChange24h": -0.0050222957,
-          "note": "RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
+          "marketCapChange24h": -0.008606023499999999,
+          "note": "RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
         }
       },
       "signal": {
-        "score": 0.093,
-        "confidence": 0.07,
+        "score": 0.039,
+        "confidence": 0.02,
         "stance": "HOLD",
-        "agreement": 0.5,
+        "agreement": 0.33,
         "contributions": [
           {
             "factor": "news",
@@ -327,14 +305,14 @@
           {
             "factor": "regime",
             "weight": 0.1,
-            "score": -0.601,
-            "contribution": -0.06
+            "score": -0.681,
+            "contribution": -0.068
           },
           {
             "factor": "momentum",
             "weight": 0.3,
-            "score": 0.049,
-            "contribution": 0.015
+            "score": -0.104,
+            "contribution": -0.031
           },
           {
             "factor": "flow",
@@ -345,9 +323,9 @@
         ]
       },
       "explain": {
-        "summary": "Stay flat Solana: composite +0.093, confidence 0.07.",
-        "why": "Drivers: news sentiment strongly supportive (1 articles: 1 positive, 0 negative (recency-weighted)); market regime strongly negative (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75).",
-        "risk": "What would change the view: market regime is pointing the other way (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75)."
+        "summary": "Stay flat Solana: composite +0.039, confidence 0.02.",
+        "why": "Drivers: news sentiment strongly supportive (1 articles: 1 positive, 0 negative (recency-weighted)); market regime strongly negative (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75); price momentum neutral (-0.32% in 24h, trading in the middle third of its daily range).",
+        "risk": "What would change the view: market regime is pointing the other way (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75)."
       },
       "decision": {
         "id": "SOL",
@@ -369,12 +347,12 @@
       },
       "factors": {
         "momentum": {
-          "score": -0.35,
+          "score": -0.386,
           "available": true,
-          "change24h": -0.0057,
-          "roi7d": -0.0074,
-          "roi1m": -0.1768,
-          "note": "24h -0.57%, 7d -0.74%, 30d -17.68%"
+          "change24h": -0.0099,
+          "roi7d": -0.0094,
+          "roi1m": -0.1785,
+          "note": "24h -0.99%, 7d -0.94%, 30d -17.85%"
         },
         "sector": {
           "score": 0,
@@ -382,71 +360,71 @@
           "note": "cross-sector index"
         },
         "news": {
-          "score": -0.07,
+          "score": -0.122,
           "available": true,
           "articles": 50,
-          "positive": 11,
-          "negative": 16,
+          "positive": 9,
+          "negative": 17,
           "evidence": [
+            {
+              "title": "The U.S. Senate rejected Trump's nomination of a Federal Trade Commission commissioner",
+              "url": "https://sosovalue.com/hot/2134662816908312577?from=888001",
+              "ageHours": 6.8,
+              "sentiment": -0.857
+            },
             {
               "title": "$140 million in total liquidations across the entire network in the past hour, primarily long positions",
               "url": "https://sosovalue.com/hot/2134651489426997250?from=888001",
-              "ageHours": 3.3,
+              "ageHours": 7.6,
               "sentiment": -0.875
             },
             {
               "title": "Justin Sun: I have refiled a lawsuit against WLFI in California state court and will voluntarily withdraw the federal court lawsuit.",
               "url": "https://sosovalue.com/hot/2134626178539671554?from=888001",
-              "ageHours": 5,
+              "ageHours": 9.2,
               "sentiment": -0.875
-            },
-            {
-              "title": "Samson Mow proposes Stonecover, a compromise plan for a post-quantum upgrade to Bitcoin, recommending the simultaneous launch of two types of addresses for users to choose between.",
-              "url": "https://sosovalue.com/hot/2134649696982794241?from=888001",
-              "ageHours": 3.4,
-              "sentiment": 0.833
             }
           ],
-          "note": "50 articles: 11 positive, 16 negative (recency-weighted)"
+          "note": "50 articles: 9 positive, 17 negative (recency-weighted)"
         },
-        "price": 8.552009212041,
+        "price": 8.534422162196,
         "regime": {
-          "score": -0.601,
+          "score": -0.681,
           "available": true,
           "label": "RISK-OFF",
-          "marketCapChange24h": -0.0050222957,
-          "note": "RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
+          "marketCapChange24h": -0.008606023499999999,
+          "note": "RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
         }
       },
       "signal": {
-        "score": -0.344,
-        "confidence": 0.26,
+        "score": -0.392,
+        "confidence": 0.29,
         "stance": "SELL",
         "agreement": 1,
         "contributions": [
           {
             "factor": "momentum",
             "weight": 0.45,
-            "score": -0.35,
-            "contribution": -0.157
+            "score": -0.386,
+            "contribution": -0.174
           },
           {
             "factor": "regime",
             "weight": 0.15,
-            "score": -0.601,
-            "contribution": -0.09
+            "score": -0.681,
+            "contribution": -0.102
           },
           {
             "factor": "news",
             "weight": 0.15,
-            "score": -0.07,
-            "contribution": -0.01
+            "score": -0.122,
+            "contribution": -0.018
           }
         ]
       },
       "explain": {
-        "summary": "Lean short / reduce SSI MAG7 index: composite -0.344, confidence 0.26.",
-        "why": "Drivers: price momentum negative (24h -0.57%, 7d -0.74%, 30d -17.68%); market regime strongly negative (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75); news sentiment neutral (50 articles: 11 positive, 16 negative (recency-weighted)).",
+        "summary": "Lean short / reduce SSI MAG7 index: composite -0.392, confidence 0.29.",
+        "why": "Drivers: price momentum negative (24h -0.99%, 7d -0.94%, 30d -17.85%); market regime strongly negative (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75); news sentiment neutral (50 articles: 9 positive, 17 negative (recency-weighted)).",
         "risk": "All live factors agree; the main risk is a macro surprise."
       },
       "decision": {
@@ -471,88 +449,82 @@
       },
       "factors": {
         "momentum": {
-          "score": 0.302,
+          "score": 0.311,
           "available": true,
-          "change24h": -0.004,
-          "roi7d": 0.0891,
-          "roi1m": 0.022,
-          "note": "24h -0.40%, 7d +8.91%, 30d +2.20%"
+          "change24h": -0.0059,
+          "roi7d": 0.0947,
+          "roi1m": 0.0273,
+          "note": "24h -0.59%, 7d +9.47%, 30d +2.73%"
         },
         "sector": {
-          "score": 0,
+          "score": 0.124,
           "available": true,
-          "rank": 9,
+          "rank": 8,
           "of": 16,
-          "change24h": -0.0047,
-          "note": "#9/16 sectors today (-0.47%, +0.00% vs median)"
+          "change24h": -0.0063,
+          "note": "#8/16 sectors today (-0.63%, +0.25% vs median)"
         },
         "news": {
-          "score": -0.028,
+          "score": 0.4,
           "available": true,
-          "articles": 2,
+          "articles": 1,
           "positive": 1,
-          "negative": 1,
+          "negative": 0,
           "evidence": [
-            {
-              "title": "Trust Wallet CEO: AI may drive over 90% of on-chain traffic, DeFi shifts to competition for existing users",
-              "url": "https://sosovalue.com/hot/2134563564035371009?from=888001",
-              "ageHours": 9.1,
-              "sentiment": -0.5
-            },
             {
               "title": "CZ speaks out in support of DeFi development: We need more DeFi",
               "url": "https://sosovalue.com/hot/2134615920835690498?from=888001",
-              "ageHours": 5.7,
+              "ageHours": 9.9,
               "sentiment": 0.4
             }
           ],
-          "note": "2 articles: 1 positive, 1 negative (recency-weighted)"
+          "note": "1 articles: 1 positive, 0 negative (recency-weighted)"
         },
-        "price": 5.985464218568,
+        "price": 6.016383967622,
         "regime": {
-          "score": -0.601,
+          "score": -0.681,
           "available": true,
           "label": "RISK-OFF",
-          "marketCapChange24h": -0.0050222957,
-          "note": "RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
+          "marketCapChange24h": -0.008606023499999999,
+          "note": "RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
         }
       },
       "signal": {
-        "score": 0.042,
-        "confidence": 0.03,
+        "score": 0.129,
+        "confidence": 0.11,
         "stance": "HOLD",
-        "agreement": 0.5,
+        "agreement": 0.75,
         "contributions": [
           {
             "factor": "momentum",
             "weight": 0.45,
-            "score": 0.302,
-            "contribution": 0.136
+            "score": 0.311,
+            "contribution": 0.14
           },
           {
             "factor": "regime",
             "weight": 0.15,
-            "score": -0.601,
-            "contribution": -0.09
+            "score": -0.681,
+            "contribution": -0.102
           },
           {
             "factor": "news",
             "weight": 0.15,
-            "score": -0.028,
-            "contribution": -0.004
+            "score": 0.4,
+            "contribution": 0.06
           },
           {
             "factor": "sector",
             "weight": 0.25,
-            "score": 0,
-            "contribution": 0
+            "score": 0.124,
+            "contribution": 0.031
           }
         ]
       },
       "explain": {
-        "summary": "Stay flat SSI DeFi index: composite +0.042, confidence 0.03.",
-        "why": "Drivers: price momentum supportive (24h -0.40%, 7d +8.91%, 30d +2.20%); market regime strongly negative (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75).",
-        "risk": "What would change the view: market regime is pointing the other way (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75)."
+        "summary": "Stay flat SSI DeFi index: composite +0.129, confidence 0.11.",
+        "why": "Drivers: price momentum supportive (24h -0.59%, 7d +9.47%, 30d +2.73%); market regime strongly negative (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75); news sentiment supportive (1 articles: 1 positive, 0 negative (recency-weighted)).",
+        "risk": "What would change the view: market regime is pointing the other way (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75)."
       },
       "decision": {
         "id": "ssiDeFi",
@@ -576,18 +548,18 @@
         "momentum": {
           "score": -0.035,
           "available": true,
-          "change24h": -0.0175,
-          "roi7d": 0.0455,
-          "roi1m": -0.0513,
-          "note": "24h -1.75%, 7d +4.55%, 30d -5.13%"
+          "change24h": -0.0153,
+          "roi7d": 0.0432,
+          "roi1m": -0.0533,
+          "note": "24h -1.53%, 7d +4.32%, 30d -5.33%"
         },
         "sector": {
-          "score": -0.358,
+          "score": -0.264,
           "available": true,
-          "rank": 12,
+          "rank": 14,
           "of": 16,
-          "change24h": -0.0122,
-          "note": "#12/16 sectors today (-1.22%, -0.75% vs median)"
+          "change24h": -0.0142,
+          "note": "#14/16 sectors today (-1.42%, -0.54% vs median)"
         },
         "news": {
           "score": 0,
@@ -595,32 +567,32 @@
           "note": "no recent news",
           "evidence": []
         },
-        "price": 4.529670696158,
+        "price": 4.519811667474,
         "regime": {
-          "score": -0.601,
+          "score": -0.681,
           "available": true,
           "label": "RISK-OFF",
-          "marketCapChange24h": -0.0050222957,
-          "note": "RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
+          "marketCapChange24h": -0.008606023499999999,
+          "note": "RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
         }
       },
       "signal": {
-        "score": -0.23,
-        "confidence": 0.2,
-        "stance": "SELL",
+        "score": -0.216,
+        "confidence": 0.18,
+        "stance": "HOLD",
         "agreement": 1,
         "contributions": [
           {
             "factor": "regime",
             "weight": 0.15,
-            "score": -0.601,
-            "contribution": -0.09
+            "score": -0.681,
+            "contribution": -0.102
           },
           {
             "factor": "sector",
             "weight": 0.25,
-            "score": -0.358,
-            "contribution": -0.089
+            "score": -0.264,
+            "contribution": -0.066
           },
           {
             "factor": "momentum",
@@ -631,18 +603,16 @@
         ]
       },
       "explain": {
-        "summary": "Lean short / reduce SSI Meme index: composite -0.23, confidence 0.2.",
-        "why": "Drivers: market regime strongly negative (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75); sector breadth negative (#12/16 sectors today (-1.22%, -0.75% vs median)).",
-        "risk": "All live factors agree; the main risk is a macro surprise."
+        "summary": "Stay flat SSI Meme index: composite -0.216, confidence 0.18.",
+        "why": "Drivers: market regime strongly negative (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75); sector breadth negative (#14/16 sectors today (-1.42%, -0.54% vs median)).",
+        "risk": "A move in ETF flows or momentum beyond the entry threshold (|score| ≥ 0.2) would trigger a ticket."
       },
       "decision": {
         "id": "ssiMeme",
-        "action": "BLOCKED",
-        "side": "SELL",
+        "action": "NONE",
         "guards": [
-          "spot market: cannot short, reduce existing holdings only"
-        ],
-        "stopPct": 0.0344
+          "no actionable stance"
+        ]
       }
     },
     {
@@ -653,88 +623,82 @@
       "venue": null,
       "factors": {
         "momentum": {
-          "score": 0.397,
+          "score": 0.417,
           "available": true,
-          "change24h": 0.0044,
-          "roi7d": 0.0849,
-          "roi1m": 0.0468,
-          "note": "24h +0.44%, 7d +8.49%, 30d +4.68%"
+          "change24h": 0.0063,
+          "roi7d": 0.0868,
+          "roi1m": 0.0485,
+          "note": "24h +0.63%, 7d +8.68%, 30d +4.85%"
         },
         "sector": {
-          "score": 0.268,
+          "score": 0.561,
           "available": true,
-          "rank": 2,
+          "rank": 1,
           "of": 16,
-          "change24h": 0.0008,
-          "note": "#2/16 sectors today (+0.08%, +0.55% vs median)"
+          "change24h": 0.0039,
+          "note": "#1/16 sectors today (+0.39%, +1.27% vs median)"
         },
         "news": {
-          "score": -0.383,
+          "score": -0.625,
           "available": true,
-          "articles": 3,
+          "articles": 1,
           "positive": 0,
-          "negative": 2,
+          "negative": 1,
           "evidence": [
             {
               "title": "AI stock selloff wipes more than $4.5 trillion off the S&P 500’s market cap, with Nvidia accounting for nearly 60%",
               "url": "https://sosovalue.com/hot/2134585903103737857?from=888001",
-              "ageHours": 7.6,
+              "ageHours": 11.9,
               "sentiment": -0.625
-            },
-            {
-              "title": "Trust Wallet CEO: AI may drive over 90% of on-chain traffic, DeFi shifts to competition for existing users",
-              "url": "https://sosovalue.com/hot/2134563564035371009?from=888001",
-              "ageHours": 9.1,
-              "sentiment": -0.5
             }
           ],
-          "note": "3 articles: 0 positive, 2 negative (recency-weighted)"
+          "note": "1 articles: 0 positive, 1 negative (recency-weighted)"
         },
-        "price": 3.418816429815,
+        "price": 3.424592915725,
         "regime": {
-          "score": -0.601,
+          "score": -0.681,
           "available": true,
           "label": "RISK-OFF",
-          "marketCapChange24h": -0.0050222957,
-          "note": "RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
+          "marketCapChange24h": -0.008606023499999999,
+          "note": "RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
         }
       },
       "signal": {
-        "score": 0.098,
-        "confidence": 0.07,
+        "score": 0.132,
+        "confidence": 0.09,
         "stance": "HOLD",
         "agreement": 0.5,
         "contributions": [
           {
             "factor": "momentum",
             "weight": 0.45,
-            "score": 0.397,
-            "contribution": 0.179
-          },
-          {
-            "factor": "regime",
-            "weight": 0.15,
-            "score": -0.601,
-            "contribution": -0.09
+            "score": 0.417,
+            "contribution": 0.188
           },
           {
             "factor": "sector",
             "weight": 0.25,
-            "score": 0.268,
-            "contribution": 0.067
+            "score": 0.561,
+            "contribution": 0.14
+          },
+          {
+            "factor": "regime",
+            "weight": 0.15,
+            "score": -0.681,
+            "contribution": -0.102
           },
           {
             "factor": "news",
             "weight": 0.15,
-            "score": -0.383,
-            "contribution": -0.057
+            "score": -0.625,
+            "contribution": -0.094
           }
         ]
       },
       "explain": {
-        "summary": "Stay flat SSI AI index: composite +0.098, confidence 0.07.",
-        "why": "Drivers: price momentum supportive (24h +0.44%, 7d +8.49%, 30d +4.68%); market regime strongly negative (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75); sector breadth supportive (#2/16 sectors today (+0.08%, +0.55% vs median)).",
-        "risk": "What would change the view: market regime is pointing the other way (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75)."
+        "summary": "Stay flat SSI AI index: composite +0.132, confidence 0.09.",
+        "why": "Drivers: price momentum supportive (24h +0.63%, 7d +8.68%, 30d +4.85%); sector breadth strongly supportive (#1/16 sectors today (+0.39%, +1.27% vs median)); market regime strongly negative (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75).",
+        "risk": "What would change the view: market regime is pointing the other way (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75)."
       },
       "decision": {
         "id": "ssiAI",
@@ -752,20 +716,20 @@
       "venue": null,
       "factors": {
         "momentum": {
-          "score": -0.068,
+          "score": -0.057,
           "available": true,
-          "change24h": -0.006,
-          "roi7d": 0.0331,
-          "roi1m": -0.0824,
-          "note": "24h -0.60%, 7d +3.31%, 30d -8.24%"
+          "change24h": -0.0053,
+          "roi7d": 0.0344,
+          "roi1m": -0.0812,
+          "note": "24h -0.53%, 7d +3.44%, 30d -8.12%"
         },
         "sector": {
-          "score": 0.164,
+          "score": 0.178,
           "available": true,
-          "rank": 4,
+          "rank": 5,
           "of": 16,
-          "change24h": -0.0014,
-          "note": "#4/16 sectors today (-0.14%, +0.33% vs median)"
+          "change24h": -0.0052,
+          "note": "#5/16 sectors today (-0.52%, +0.36% vs median)"
         },
         "news": {
           "score": 0,
@@ -773,45 +737,45 @@
           "note": "no recent news",
           "evidence": []
         },
-        "price": 6.655059252689,
+        "price": 6.663792366862,
         "regime": {
-          "score": -0.601,
+          "score": -0.681,
           "available": true,
           "label": "RISK-OFF",
-          "marketCapChange24h": -0.0050222957,
-          "note": "RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
+          "marketCapChange24h": -0.008606023499999999,
+          "note": "RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
         }
       },
       "signal": {
-        "score": -0.094,
-        "confidence": 0.06,
+        "score": -0.098,
+        "confidence": 0.07,
         "stance": "HOLD",
         "agreement": 0.67,
         "contributions": [
           {
             "factor": "regime",
             "weight": 0.15,
-            "score": -0.601,
-            "contribution": -0.09
+            "score": -0.681,
+            "contribution": -0.102
           },
           {
             "factor": "sector",
             "weight": 0.25,
-            "score": 0.164,
-            "contribution": 0.041
+            "score": 0.178,
+            "contribution": 0.045
           },
           {
             "factor": "momentum",
             "weight": 0.45,
-            "score": -0.068,
-            "contribution": -0.031
+            "score": -0.057,
+            "contribution": -0.026
           }
         ]
       },
       "explain": {
-        "summary": "Stay flat SSI Layer1 index: composite -0.094, confidence 0.06.",
-        "why": "Drivers: market regime strongly negative (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75); sector breadth supportive (#4/16 sectors today (-0.14%, +0.33% vs median)); price momentum neutral (24h -0.60%, 7d +3.31%, 30d -8.24%).",
-        "risk": "What would change the view: sector breadth is pointing the other way (#4/16 sectors today (-0.14%, +0.33% vs median))."
+        "summary": "Stay flat SSI Layer1 index: composite -0.098, confidence 0.07.",
+        "why": "Drivers: market regime strongly negative (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75); sector breadth supportive (#5/16 sectors today (-0.52%, +0.36% vs median)); price momentum neutral (24h -0.53%, 7d +3.44%, 30d -8.12%).",
+        "risk": "What would change the view: sector breadth is pointing the other way (#5/16 sectors today (-0.52%, +0.36% vs median))."
       },
       "decision": {
         "id": "ssiLayer1",
@@ -829,65 +793,74 @@
       "venue": null,
       "factors": {
         "momentum": {
-          "score": -0.54,
+          "score": -0.623,
           "available": true,
-          "change24h": -0.0758,
-          "roi7d": -0.0167,
-          "roi1m": -0.1703,
-          "note": "24h -7.58%, 7d -1.67%, 30d -17.03%"
+          "change24h": -0.0737,
+          "roi7d": -0.0349,
+          "roi1m": -0.1857,
+          "note": "24h -7.37%, 7d -3.49%, 30d -18.57%"
         },
         "sector": {
-          "score": -0.996,
+          "score": -0.991,
           "available": true,
           "rank": 16,
           "of": 16,
-          "change24h": -0.0679,
-          "note": "#16/16 sectors today (-6.79%, -6.32% vs median)"
+          "change24h": -0.0629,
+          "note": "#16/16 sectors today (-6.29%, -5.41% vs median)"
         },
         "news": {
           "score": 0,
-          "available": false,
-          "note": "no recent news",
-          "evidence": []
+          "available": true,
+          "articles": 1,
+          "positive": 0,
+          "negative": 0,
+          "evidence": [],
+          "note": "1 articles: 0 positive, 0 negative (recency-weighted)"
         },
-        "price": 3.006056642997,
+        "price": 2.950291812473,
         "regime": {
-          "score": -0.601,
+          "score": -0.681,
           "available": true,
           "label": "RISK-OFF",
-          "marketCapChange24h": -0.0050222957,
-          "note": "RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
+          "marketCapChange24h": -0.008606023499999999,
+          "note": "RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75"
         }
       },
       "signal": {
-        "score": -0.685,
-        "confidence": 0.53,
+        "score": -0.63,
+        "confidence": 0.63,
         "stance": "SELL",
         "agreement": 1,
         "contributions": [
           {
-            "factor": "sector",
-            "weight": 0.25,
-            "score": -0.996,
-            "contribution": -0.249
-          },
-          {
             "factor": "momentum",
             "weight": 0.45,
-            "score": -0.54,
-            "contribution": -0.243
+            "score": -0.623,
+            "contribution": -0.28
+          },
+          {
+            "factor": "sector",
+            "weight": 0.25,
+            "score": -0.991,
+            "contribution": -0.248
           },
           {
             "factor": "regime",
             "weight": 0.15,
-            "score": -0.601,
-            "contribution": -0.09
+            "score": -0.681,
+            "contribution": -0.102
+          },
+          {
+            "factor": "news",
+            "weight": 0.15,
+            "score": 0,
+            "contribution": 0
           }
         ]
       },
       "explain": {
-        "summary": "Lean short / reduce SSI RWA index: composite -0.685, confidence 0.53.",
-        "why": "Drivers: sector breadth strongly negative (#16/16 sectors today (-6.79%, -6.32% vs median)); price momentum strongly negative (24h -7.58%, 7d -1.67%, 30d -17.03%); market regime strongly negative (RISK-OFF: total crypto market cap -0.50% in 24h, BTC ETF flow score -0.507, macro risk 0.75).",
+        "summary": "Lean short / reduce SSI RWA index: composite -0.63, confidence 0.63.",
+        "why": "Drivers: price momentum strongly negative (24h -7.37%, 7d -3.49%, 30d -18.57%); sector breadth strongly negative (#16/16 sectors today (-6.29%, -5.41% vs median)); market regime strongly negative (RISK-OFF: total crypto market cap -0.86% in 24h, BTC ETF flow score -0.507, macro risk 0.75).",
         "risk": "All live factors agree; the main risk is a macro surprise."
       },
       "decision": {
@@ -897,13 +870,13 @@
         "guards": [
           "no SoDEX market for this asset"
         ],
-        "stopPct": 0.02
+        "stopPct": 0.0264
       }
     }
   ],
   "sizing": {
-    "grossExposure": 580.81,
-    "grossPct": 5.81,
+    "grossExposure": 404.04,
+    "grossPct": 4.04,
     "config": {
       "equity": 10000,
       "riskPerTrade": 0.01,
@@ -918,33 +891,45 @@
   },
   "tickets": [
     {
-      "id": "tm-6377b7cb",
+      "id": "tm-1fa4be7f",
       "asset": "BTC",
       "label": "Bitcoin",
       "venue": "SoDEX mainnet perps",
       "symbol": "BTC-USD",
       "side": "SELL",
-      "notional": 580.81,
+      "notional": 404.04,
       "status": "AWAITING_CONFIRMATION",
       "reasons": [],
       "orderType": "LIMIT_IOC",
-      "limitPrice": 46722,
-      "estAvgPrice": 46722,
-      "quantity": 0.012431188733359015,
-      "stopPrice": 49034.739,
+      "limitPrice": 46641,
+      "estAvgPrice": 46641,
+      "quantity": 0.008662764520486269,
+      "stopPrice": 48949.7295,
       "stopPct": 0.0495,
-      "maxLoss": 28.75,
+      "maxLoss": 20,
       "spreadBps": 0.2,
       "slippageBps": 0.1,
       "levelsUsed": 1,
-      "mid": 46722.5
+      "mid": 46641.5
     }
   ],
   "track": {
-    "tickets": 243,
-    "pnl": 12847.95,
-    "hitRate": 61,
+    "tickets": 244,
+    "pnl": 12920.15,
+    "hitRate": 62,
     "rows": [
+      {
+        "id": "tm-6377b7cb",
+        "openedAt": "2026-12-20T17:21:24.616Z",
+        "asset": "BTC",
+        "symbol": "BTC-USD",
+        "side": "SELL",
+        "entry": 46722,
+        "mark": 46641,
+        "stopped": false,
+        "returnPct": 0.17,
+        "pnl": 1.01
+      },
       {
         "id": "tm-e49920bb",
         "openedAt": "2026-12-20T12:14:11.903Z",
@@ -952,10 +937,10 @@
         "symbol": "BTC-USD",
         "side": "SELL",
         "entry": 46421,
-        "mark": 46737,
+        "mark": 46641,
         "stopped": false,
-        "returnPct": -0.68,
-        "pnl": -10.17
+        "returnPct": -0.47,
+        "pnl": -7.08
       },
       {
         "id": "tm-f5f30716",
@@ -964,10 +949,10 @@
         "symbol": "vDEFIssi_vUSDC",
         "side": "BUY",
         "entry": 0.37050140702946954,
-        "mark": 0.3703,
+        "mark": 0.3724,
         "stopped": false,
-        "returnPct": -0.05,
-        "pnl": -0.18
+        "returnPct": 0.51,
+        "pnl": 1.66
       },
       {
         "id": "tm-6535b90e",
@@ -976,10 +961,10 @@
         "symbol": "ETH-USD",
         "side": "SELL",
         "entry": 1544.3,
-        "mark": 1545.9,
+        "mark": 1548.7,
         "stopped": false,
-        "returnPct": -0.1,
-        "pnl": -0.55
+        "returnPct": -0.28,
+        "pnl": -1.5
       },
       {
         "id": "tm-c0c96cda",
@@ -988,10 +973,10 @@
         "symbol": "BTC-USD",
         "side": "SELL",
         "entry": 46376,
-        "mark": 46737,
+        "mark": 46641,
         "stopped": false,
-        "returnPct": -0.78,
-        "pnl": -13.38
+        "returnPct": -0.57,
+        "pnl": -9.82
       },
       {
         "id": "tm-9bea9406",
@@ -1000,10 +985,10 @@
         "symbol": "vDEFIssi_vUSDC",
         "side": "BUY",
         "entry": 0.3745547530724498,
-        "mark": 0.3703,
+        "mark": 0.3724,
         "stopped": false,
-        "returnPct": -1.14,
-        "pnl": -4.73
+        "returnPct": -0.58,
+        "pnl": -2.39
       },
       {
         "id": "tm-5b6585f6",
@@ -1012,10 +997,10 @@
         "symbol": "ETH-USD",
         "side": "BUY",
         "entry": 1558.6,
-        "mark": 1545.9,
+        "mark": 1548.7,
         "stopped": false,
-        "returnPct": -0.81,
-        "pnl": -4.14
+        "returnPct": -0.64,
+        "pnl": -3.23
       },
       {
         "id": "tm-39af005b",
@@ -1024,10 +1009,10 @@
         "symbol": "SOL-USD",
         "side": "BUY",
         "entry": 60.22,
-        "mark": 60.11,
+        "mark": 60.07,
         "stopped": false,
-        "returnPct": -0.18,
-        "pnl": -1.54
+        "returnPct": -0.25,
+        "pnl": -2.09
       },
       {
         "id": "tm-ca57ebef",
@@ -1036,10 +1021,10 @@
         "symbol": "vDEFIssi_vUSDC",
         "side": "BUY",
         "entry": 0.37302210128161234,
-        "mark": 0.3703,
+        "mark": 0.3724,
         "stopped": false,
-        "returnPct": -0.73,
-        "pnl": -2.59
+        "returnPct": -0.17,
+        "pnl": -0.59
       },
       {
         "id": "tm-d8c3f47b",
@@ -1048,10 +1033,10 @@
         "symbol": "BTC-USD",
         "side": "BUY",
         "entry": 47205,
-        "mark": 46737,
+        "mark": 46641,
         "stopped": false,
-        "returnPct": -0.99,
-        "pnl": -4.55
+        "returnPct": -1.19,
+        "pnl": -5.49
       },
       {
         "id": "tm-97f7e526",
@@ -1060,10 +1045,10 @@
         "symbol": "SOL-USD",
         "side": "BUY",
         "entry": 60.25,
-        "mark": 60.11,
+        "mark": 60.07,
         "stopped": false,
-        "returnPct": -0.23,
-        "pnl": -1.09
+        "returnPct": -0.3,
+        "pnl": -1.41
       },
       {
         "id": "tm-4f3ae617",
@@ -1072,10 +1057,10 @@
         "symbol": "ETH-USD",
         "side": "BUY",
         "entry": 1562.6,
-        "mark": 1545.9,
+        "mark": 1548.7,
         "stopped": false,
-        "returnPct": -1.07,
-        "pnl": -6.43
+        "returnPct": -0.89,
+        "pnl": -5.35
       },
       {
         "id": "tm-e8a681e5",
@@ -1084,10 +1069,10 @@
         "symbol": "vMEMEssi_vUSDC",
         "side": "BUY",
         "entry": 0.13063681709874053,
-        "mark": 0.1279,
+        "mark": 0.1276,
         "stopped": false,
-        "returnPct": -2.09,
-        "pnl": -22.88
+        "returnPct": -2.32,
+        "pnl": -25.38
       },
       {
         "id": "tm-970e0ea3",
@@ -1096,10 +1081,10 @@
         "symbol": "BTC-USD",
         "side": "BUY",
         "entry": 47115,
-        "mark": 46737,
+        "mark": 46641,
         "stopped": false,
-        "returnPct": -0.8,
-        "pnl": -2.07
+        "returnPct": -1.01,
+        "pnl": -2.59
       },
       {
         "id": "tm-acc8d877",
@@ -1108,10 +1093,10 @@
         "symbol": "vDEFIssi_vUSDC",
         "side": "BUY",
         "entry": 0.371867886408304,
-        "mark": 0.3703,
+        "mark": 0.3724,
         "stopped": false,
-        "returnPct": -0.42,
-        "pnl": -1.73
+        "returnPct": 0.14,
+        "pnl": 0.59
       },
       {
         "id": "tm-a7e4f50e",
@@ -1120,10 +1105,10 @@
         "symbol": "SOL-USD",
         "side": "BUY",
         "entry": 60.34,
-        "mark": 60.11,
+        "mark": 60.07,
         "stopped": false,
-        "returnPct": -0.38,
-        "pnl": -1.75
+        "returnPct": -0.45,
+        "pnl": -2.05
       },
       {
         "id": "tm-de72e88f",
@@ -1132,10 +1117,10 @@
         "symbol": "ETH-USD",
         "side": "BUY",
         "entry": 1561.7,
-        "mark": 1545.9,
+        "mark": 1548.7,
         "stopped": false,
-        "returnPct": -1.01,
-        "pnl": -5.56
+        "returnPct": -0.83,
+        "pnl": -4.58
       },
       {
         "id": "tm-3e23ce72",
@@ -1144,10 +1129,10 @@
         "symbol": "BTC-USD",
         "side": "BUY",
         "entry": 46886,
-        "mark": 46737,
+        "mark": 46641,
         "stopped": false,
-        "returnPct": -0.32,
-        "pnl": -1
+        "returnPct": -0.52,
+        "pnl": -1.65
       },
       {
         "id": "tm-9f11eaae",
@@ -1156,10 +1141,10 @@
         "symbol": "vDEFIssi_vUSDC",
         "side": "BUY",
         "entry": 0.3698901346687941,
-        "mark": 0.3703,
+        "mark": 0.3724,
         "stopped": false,
-        "returnPct": 0.11,
-        "pnl": 0.64
+        "returnPct": 0.68,
+        "pnl": 3.9
       },
       {
         "id": "tm-41623243",
@@ -1168,10 +1153,10 @@
         "symbol": "SOL-USD",
         "side": "BUY",
         "entry": 59.68,
-        "mark": 60.11,
+        "mark": 60.07,
         "stopped": false,
-        "returnPct": 0.72,
-        "pnl": 3.12
+        "returnPct": 0.65,
+        "pnl": 2.83
       },
       {
         "id": "tm-0cb8734e",
@@ -1180,10 +1165,10 @@
         "symbol": "ETH-USD",
         "side": "BUY",
         "entry": 1556.3,
-        "mark": 1545.9,
+        "mark": 1548.7,
         "stopped": false,
-        "returnPct": -0.67,
-        "pnl": -3.29
+        "returnPct": -0.49,
+        "pnl": -2.4
       },
       {
         "id": "tm-d5b2869b",
@@ -1192,10 +1177,10 @@
         "symbol": "ETH-USD",
         "side": "BUY",
         "entry": 1525.6,
-        "mark": 1545.9,
+        "mark": 1548.7,
         "stopped": false,
-        "returnPct": 1.33,
-        "pnl": 2.44
+        "returnPct": 1.51,
+        "pnl": 2.78
       },
       {
         "id": "tm-54cc873b",
@@ -1204,10 +1189,10 @@
         "symbol": "vDEFIssi_vUSDC",
         "side": "BUY",
         "entry": 0.36760756026594116,
-        "mark": 0.3703,
+        "mark": 0.3724,
         "stopped": false,
-        "returnPct": 0.73,
-        "pnl": 5.18
+        "returnPct": 1.3,
+        "pnl": 9.22
       },
       {
         "id": "tm-9a4f74d9",
@@ -1216,10 +1201,10 @@
         "symbol": "SOL-USD",
         "side": "SELL",
         "entry": 55.33,
-        "mark": 60.11,
+        "mark": 60.07,
         "stopped": false,
-        "returnPct": -8.64,
-        "pnl": -27.99
+        "returnPct": -8.57,
+        "pnl": -27.76
       },
       {
         "id": "tm-b7939f66",
@@ -1228,22 +1213,10 @@
         "symbol": "BTC-USD",
         "side": "SELL",
         "entry": 44473,
-        "mark": 46737,
+        "mark": 46641,
         "stopped": false,
-        "returnPct": -5.09,
-        "pnl": -38.96
-      },
-      {
-        "id": "tm-de7fe79c",
-        "openedAt": "2026-12-18T05:21:00.954Z",
-        "asset": "BTC",
-        "symbol": "BTC-USD",
-        "side": "SELL",
-        "entry": 44563,
-        "mark": 46737,
-        "stopped": false,
-        "returnPct": -4.88,
-        "pnl": -34.41
+        "returnPct": -4.87,
+        "pnl": -37.3
       }
     ]
   },
