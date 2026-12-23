@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23T05:59:16.449Z",
+  "generatedAt": "2026-12-23T13:47:13.915Z",
   "network": "testnet",
   "ticket": {
-    "id": "tm-5af779c4",
-    "asset": "ssiDeFi",
+    "id": "tm-7f59764c",
+    "asset": "ssiMeme",
     "side": "BUY",
-    "symbol": "vDEFIssi_vUSDC",
-    "notional": 962.09,
-    "limitPrice": 0.3588,
-    "slippageBps": 12.3
+    "symbol": "vMEMEssi_vUSDC",
+    "notional": 672.13,
+    "limitPrice": 0.1255,
+    "slippageBps": 30
   },
   "market": "spot",
   "filters": {
-    "symbolID": 22,
+    "symbolID": 23,
     "tickSize": "0.0001",
     "stepSize": "0.01",
     "minQuantity": "0.01",
@@ -21,15 +21,15 @@
   "status": "SIGNED_PREVIEW",
   "keyMode": "ephemeral key generated for this preview (not registered, never sent)",
   "order": {
-    "symbolID": 22,
-    "clOrdID": "tm-5af779c4",
+    "symbolID": 23,
+    "clOrdID": "tm-7f59764c",
     "side": 1,
     "type": 1,
     "timeInForce": 3,
-    "price": "0.3588",
-    "quantity": "2682.97"
+    "price": "0.1255",
+    "quantity": "5358.80"
   },
-  "orderNotional": 962.65,
+  "orderNotional": 672.53,
   "request": {
     "method": "POST",
     "url": "https://testnet-gw.sodex.dev/api/v1/spot/trade/orders/batch",
@@ -37,31 +37,31 @@
       "accountID": 0,
       "orders": [
         {
-          "symbolID": 22,
-          "clOrdID": "tm-5af779c4",
+          "symbolID": 23,
+          "clOrdID": "tm-7f59764c",
           "side": 1,
           "type": 1,
           "timeInForce": 3,
-          "price": "0.3588",
-          "quantity": "2682.97"
+          "price": "0.1255",
+          "quantity": "5358.80"
         }
       ]
     },
     "headers": {
       "Content-Type": "application/json",
       "Accept": "application/json",
-      "X-API-Nonce": "1798005556836",
-      "X-API-Sign": "0x01c83ba5e7061770…",
+      "X-API-Nonce": "1798033634263",
+      "X-API-Sign": "0x01d7556149f0b166…",
       "X-API-Key": "preview-key"
     }
   },
-  "payloadHash": "0x380379caca8332ee458d0693230bb893e5a7ffaae95259165732177e347374af",
+  "payloadHash": "0x1f2f737562a5307ca8799e178c755f0bd3a79bd63ea5c3ee06be074e5bcea195",
   "eip712Domain": {
     "name": "spot",
     "version": "1",
     "chainId": 138565,
     "verifyingContract": "0x0000000000000000000000000000000000000000"
   },
-  "signer": "0x96569f9dbD604B728452F32F06Fde9fb88D35D69",
+  "signer": "0x98560eb9D75c77D65D14bD655429bFBA72AFf7A5",
   "signatureSelfCheck": true
 }
