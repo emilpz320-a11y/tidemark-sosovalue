@@ -12197,6 +12197,96 @@
           "stop": 51103.704600000005
         }
       ]
+    },
+    {
+      "at": "2026-12-24T06:02:10.010Z",
+      "regime": "NEUTRAL",
+      "macroRisk": 0,
+      "signals": [
+        {
+          "id": "BTC",
+          "score": 0.08,
+          "confidence": 0.1,
+          "stance": "HOLD",
+          "price": 47632.47
+        },
+        {
+          "id": "ETH",
+          "score": 0.25,
+          "confidence": 0.34,
+          "stance": "BUY",
+          "price": 1542.56
+        },
+        {
+          "id": "SOL",
+          "score": -0.056,
+          "confidence": 0.06,
+          "stance": "HOLD",
+          "price": 59.53
+        },
+        {
+          "id": "ssiMAG7",
+          "score": 0.019,
+          "confidence": 0.02,
+          "stance": "HOLD",
+          "price": 8.691004442532
+        },
+        {
+          "id": "ssiDeFi",
+          "score": 0.278,
+          "confidence": 0.38,
+          "stance": "BUY",
+          "price": 6.011971294941
+        },
+        {
+          "id": "ssiMeme",
+          "score": 0.266,
+          "confidence": 0.36,
+          "stance": "BUY",
+          "price": 4.537379696367
+        },
+        {
+          "id": "ssiAI",
+          "score": 0.466,
+          "confidence": 0.75,
+          "stance": "BUY",
+          "price": 3.480574738267
+        },
+        {
+          "id": "ssiLayer1",
+          "score": 0.157,
+          "confidence": 0.21,
+          "stance": "HOLD",
+          "price": 6.689425259661
+        },
+        {
+          "id": "ssiRWA",
+          "score": -0.15,
+          "confidence": 0.12,
+          "stance": "HOLD",
+          "price": 2.758464681477
+        }
+      ],
+      "tickets": [
+        {
+          "id": "tm-912b5d91",
+          "asset": "ssiDeFi",
+          "symbol": "vDEFIssi_vUSDC",
+          "side": "BUY",
+          "notional": 1102.4,
+          "entry": 0.37190778062410934,
+          "stop": 0.35907696219257756
+        },
+        {
+          "id": "tm-6c72ad0d",
+          "asset": "ETH",
+          "symbol": "ETH-USD",
+          "side": "BUY",
+          "notional": 538.4,
+          "entry": 1542.1,
+          "stop": 1444.6392799999999
+        }
+      ]
     }
   ]
 }
