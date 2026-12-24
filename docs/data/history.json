@@ -12386,6 +12386,105 @@
           "stop": 44647.248400000004
         }
       ]
+    },
+    {
+      "at": "2026-12-24T22:53:47.501Z",
+      "regime": "RISK-ON",
+      "macroRisk": 0,
+      "signals": [
+        {
+          "id": "BTC",
+          "score": 0.319,
+          "confidence": 0.43,
+          "stance": "BUY",
+          "price": 49156.85
+        },
+        {
+          "id": "ETH",
+          "score": 0.333,
+          "confidence": 0.53,
+          "stance": "BUY",
+          "price": 1560.71
+        },
+        {
+          "id": "SOL",
+          "score": -0.029,
+          "confidence": 0.03,
+          "stance": "HOLD",
+          "price": 61.09
+        },
+        {
+          "id": "ssiMAG7",
+          "score": 0.178,
+          "confidence": 0.21,
+          "stance": "HOLD",
+          "price": 8.895995007308
+        },
+        {
+          "id": "ssiDeFi",
+          "score": 0.407,
+          "confidence": 0.55,
+          "stance": "BUY",
+          "price": 6.084151590213
+        },
+        {
+          "id": "ssiMeme",
+          "score": 0.158,
+          "confidence": 0.22,
+          "stance": "HOLD",
+          "price": 4.57801220329
+        },
+        {
+          "id": "ssiAI",
+          "score": 0.062,
+          "confidence": 0.08,
+          "stance": "HOLD",
+          "price": 3.472794621012
+        },
+        {
+          "id": "ssiLayer1",
+          "score": 0.298,
+          "confidence": 0.4,
+          "stance": "BUY",
+          "price": 6.781167468436
+        },
+        {
+          "id": "ssiRWA",
+          "score": -0.485,
+          "confidence": 0.62,
+          "stance": "SELL",
+          "price": 2.734526460863
+        }
+      ],
+      "tickets": [
+        {
+          "id": "tm-24e7af26",
+          "asset": "ssiDeFi",
+          "symbol": "vDEFIssi_vUSDC",
+          "side": "BUY",
+          "notional": 1250.14,
+          "entry": 0.3772371046282769,
+          "stop": 0.36063867202463273
+        },
+        {
+          "id": "tm-188ab856",
+          "asset": "ETH",
+          "symbol": "ETH-USD",
+          "side": "BUY",
+          "notional": 623.16,
+          "entry": 1561,
+          "stop": 1428.1589000000001
+        },
+        {
+          "id": "tm-34450eaa",
+          "asset": "BTC",
+          "symbol": "BTC-USD",
+          "side": "BUY",
+          "notional": 457.93,
+          "entry": 49153,
+          "stop": 44537.5333
+        }
+      ]
     }
   ]
 }
