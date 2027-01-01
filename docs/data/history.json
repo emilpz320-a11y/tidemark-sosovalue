@@ -14020,6 +14020,96 @@
         }
       ],
       "tickets": []
+    },
+    {
+      "at": "2027-01-01T19:51:13.759Z",
+      "regime": "RISK-ON",
+      "macroRisk": 0,
+      "signals": [
+        {
+          "id": "BTC",
+          "score": 0.067,
+          "confidence": 0.07,
+          "stance": "HOLD",
+          "price": 49116.45
+        },
+        {
+          "id": "ETH",
+          "score": 0.044,
+          "confidence": 0.06,
+          "stance": "HOLD",
+          "price": 1612.2
+        },
+        {
+          "id": "SOL",
+          "score": 0.502,
+          "confidence": 0.6,
+          "stance": "BUY",
+          "price": 60.87
+        },
+        {
+          "id": "ssiMAG7",
+          "score": -0.167,
+          "confidence": 0.16,
+          "stance": "HOLD",
+          "price": 8.922563068721
+        },
+        {
+          "id": "ssiDeFi",
+          "score": 0.349,
+          "confidence": 0.47,
+          "stance": "BUY",
+          "price": 6.1822899327
+        },
+        {
+          "id": "ssiMeme",
+          "score": -0.114,
+          "confidence": 0.09,
+          "stance": "HOLD",
+          "price": 4.381231817976
+        },
+        {
+          "id": "ssiAI",
+          "score": 0.401,
+          "confidence": 0.64,
+          "stance": "BUY",
+          "price": 3.486737619733
+        },
+        {
+          "id": "ssiLayer1",
+          "score": 0.056,
+          "confidence": 0.06,
+          "stance": "HOLD",
+          "price": 6.994313801022
+        },
+        {
+          "id": "ssiRWA",
+          "score": 0.089,
+          "confidence": 0.1,
+          "stance": "HOLD",
+          "price": 2.619730312355
+        }
+      ],
+      "tickets": [
+        {
+          "id": "tm-8eed44d7",
+          "asset": "SOL",
+          "symbol": "SOL-USD",
+          "side": "BUY",
+          "notional": 1183.43,
+          "entry": 60.82,
+          "stop": 57.736426
+        },
+        {
+          "id": "tm-97a62f9a",
+          "asset": "ssiDeFi",
+          "symbol": "vDEFIssi_vUSDC",
+          "side": "BUY",
+          "notional": 2000,
+          "entry": 0.38259939816644795,
+          "stop": 0.374947410203119
+        }
+      ]
     }
   ]
 }
